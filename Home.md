@@ -1,11 +1,1 @@
-
-<!DOCTYPE html>
- <html lang="en-US"> 
- <head>
-  <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1">
-   <title>Time right now:</title>
-    </head> 
-    <body>  
-     <form> <p>Enter an email address:</p> <input id='email'> <button type='submit' id='validate'>Validate!</button> </form> <h2 id='result'></h2>
-      </body>
-       </html>
+[https://tai-004.github.io/testes.tai-004.github.io/](https://tai-004.github.io/testes.tai-004.github.io/)
